@@ -1,0 +1,18 @@
+VCD info: dumpfile build/uart.vcd opened for output.
+F1: Reset and idle test
+PASS: Reset
+F2: Transmit one byte
+PASS: F2 TX frame and timing
+F3: Receive one byte
+F3: RX byte check completed
+F4: 256 random bytes
+Random loopback completed
+F5: Frame error test
+PASS: Frame error detected
+F6: Overrun error test
+PASS: Overrun error detected
+-----------------------------
+Correct bytes = 257
+Mismatches    = 0
+TESTBENCH PASSED
+tb/tb_uart.v:292: $finish called at 841140000 (1ps)
