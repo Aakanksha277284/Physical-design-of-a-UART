@@ -1,0 +1,63 @@
+========================================
+Period: 10 ns | Utilization: 30%
+Variant: p10_u30_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 10 ns | Utilization: 45%
+Variant: p10_u45_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 10 ns | Utilization: 60%
+Variant: p10_u60_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 6 ns | Utilization: 30%
+Variant: p6_u30_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 6 ns | Utilization: 45%
+Variant: p6_u45_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 6 ns | Utilization: 60%
+Variant: p6_u60_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 4.5 ns | Utilization: 30%
+Variant: p4p5_u30_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 4.5 ns | Utilization: 45%
+Variant: p4p5_u45_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 4.5 ns | Utilization: 60%
+Variant: p4p5_u60_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 3.5 ns | Utilization: 30%
+Variant: p3p5_u30_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 3.5 ns | Utilization: 45%
+Variant: p3p5_u45_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+Period: 3.5 ns | Utilization: 60%
+Variant: p3p5_u60_dynamic
+========================================
+SKIPPED: Final GDS and DEF already exist.
+========================================
+SWEEP FINISHED
+========================================

@@ -1,0 +1,9 @@
+{
+	"globalroute__route__net": 650,
+	"globalroute__route__net__special": 2,
+	"globalroute__global_route__wirelength": 18202,
+	"globalroute__flow__warnings__count": 10,
+	"globalroute__flow__errors__count": 1,
+	"globalroute__flow__warnings__count:DRT-0349": 10,
+	"globalroute__flow__warnings__type_count": 1
+}

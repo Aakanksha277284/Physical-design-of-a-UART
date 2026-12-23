@@ -1,0 +1,94 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+read_liberty /home/aakanksha/Crucible/ORFS/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/uart_sweep_test/p4p5_u45_dynamic/3_3_place_gp.odb
+read_sdc ./results/sky130hd/uart_sweep_test/p4p5_u45_dynamic/3_3_place_gp.sdc
+source /home/aakanksha/Crucible/ORFS/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics -placement
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       607
+       10 |     +0.0% |       0 |       0 |             0 |       597
+       20 |     +0.0% |       0 |       0 |             0 |       587
+       30 |     +0.0% |       0 |       0 |             0 |       577
+       40 |     +0.0% |       0 |       0 |             0 |       567
+       50 |     +0.0% |       0 |       0 |             0 |       557
+       60 |     +0.0% |       0 |       0 |             0 |       547
+       70 |     +0.0% |       0 |       0 |             0 |       537
+       80 |     +0.0% |       0 |       0 |             0 |       527
+       90 |     +0.0% |       0 |       0 |             0 |       517
+      100 |     +0.0% |       0 |       0 |             0 |       507
+      110 |     +0.0% |       0 |       0 |             0 |       497
+      120 |     +0.0% |       0 |       0 |             0 |       487
+      130 |     +0.0% |       0 |       0 |             0 |       477
+      140 |     +0.0% |       0 |       0 |             0 |       467
+      150 |     +0.0% |       0 |       0 |             0 |       457
+      160 |     +0.0% |       0 |       0 |             0 |       447
+      170 |     +0.0% |       0 |       0 |             0 |       437
+      180 |     +0.0% |       0 |       0 |             0 |       427
+      190 |     +0.0% |       0 |       0 |             0 |       417
+      200 |     +0.0% |       0 |       0 |             0 |       407
+      210 |     +0.0% |       0 |       0 |             0 |       397
+      220 |     +0.0% |       0 |       0 |             0 |       387
+      230 |     +0.0% |       0 |       0 |             0 |       377
+      240 |     +0.0% |       0 |       0 |             0 |       367
+      250 |     +0.0% |       0 |       0 |             0 |       357
+      260 |     +0.0% |       0 |       0 |             0 |       347
+      270 |     +0.0% |       0 |       0 |             0 |       337
+      280 |     +0.0% |       0 |       0 |             0 |       327
+      290 |     +0.0% |       0 |       0 |             0 |       317
+      300 |     +0.0% |       0 |       0 |             0 |       307
+      310 |     +0.0% |       0 |       0 |             0 |       297
+      320 |     +0.0% |       0 |       0 |             0 |       287
+      330 |     +0.0% |       0 |       0 |             0 |       277
+      340 |     +0.0% |       0 |       0 |             0 |       267
+      350 |     +0.0% |       0 |       0 |             0 |       257
+      360 |     +0.0% |       0 |       0 |             0 |       247
+      370 |     +0.0% |       0 |       0 |             0 |       237
+      380 |     +0.0% |       0 |       0 |             0 |       227
+      390 |     +0.0% |       0 |       0 |             0 |       217
+      400 |     +0.0% |       0 |       0 |             0 |       207
+      410 |     +0.0% |       0 |       0 |             0 |       197
+      420 |     +0.0% |       0 |       0 |             0 |       187
+      430 |     +0.0% |       0 |       0 |             0 |       177
+      440 |     +0.0% |       0 |       0 |             0 |       167
+      450 |     +0.0% |       0 |       0 |             0 |       157
+      460 |     +0.0% |       0 |       0 |             0 |       147
+      470 |     +0.0% |       0 |       0 |             0 |       137
+      480 |     +0.0% |       0 |       0 |             0 |       127
+      490 |     +0.0% |       0 |       0 |             0 |       117
+      500 |     +0.0% |       0 |       0 |             0 |       107
+      510 |     +0.0% |       0 |       0 |             0 |        97
+      520 |     +0.0% |       0 |       0 |             0 |        87
+      530 |     +0.0% |       0 |       0 |             0 |        77
+      540 |     +0.0% |       0 |       0 |             0 |        67
+      550 |     +0.0% |       0 |       0 |             0 |        57
+      560 |     +0.0% |       0 |       0 |             0 |        47
+      570 |     +0.0% |       0 |       0 |             0 |        37
+      580 |     +0.0% |       0 |       0 |             0 |        27
+      590 |     +0.0% |       0 |       0 |             0 |        17
+      600 |     +0.0% |       0 |       0 |             0 |         7
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.11s
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 5220 um^2 53% utilization.
+Instance count before 701, after 701
+Pin count before 1977, after 1977
+write_sdc -no_timestamp ./results/sky130hd/uart_sweep_test/p4p5_u45_dynamic/3_4_place_resized.sdc
+write_db ./results/sky130hd/uart_sweep_test/p4p5_u45_dynamic/3_4_place_resized.odb
+Elapsed time: 0:01.92[h:]min:sec. CPU time: user 1.98 sys 0.48 (128%). Peak memory: 146268KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb          1        2     1.28      142 c9ffec2d99
+3_4_place_resized      .sdc                                       724ec2ed46

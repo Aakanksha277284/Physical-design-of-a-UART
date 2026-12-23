@@ -1,0 +1,6 @@
+Reading results/sky130hd/uart_sweep_test/p3p5_u30_pinfix_d45/6_final.gds ..
+    0.2s DRC section
+    0.2s BEOL section
+   17.7s OFFGRID-ANGLES section
+   18.3s Writing report database: /home/aakanksha/Crucible/workspace/uart_project/WEEK_2/final_audit/drc/p3p5_u30_pinfix_d45.lyrdb ..
+   18.3s Total violations: 0

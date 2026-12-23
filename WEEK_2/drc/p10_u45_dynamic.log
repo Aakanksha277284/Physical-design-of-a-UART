@@ -1,0 +1,6 @@
+Reading results/sky130hd/uart_sweep_test/p10_u45_dynamic/6_final.gds ..
+    0.1s DRC section
+    0.1s BEOL section
+   12.3s OFFGRID-ANGLES section
+   12.7s Writing report database: /home/aakanksha/Crucible/workspace/uart_project/WEEK_2/final_audit/drc/p10_u45_dynamic.lyrdb ..
+   12.7s Total violations: 0

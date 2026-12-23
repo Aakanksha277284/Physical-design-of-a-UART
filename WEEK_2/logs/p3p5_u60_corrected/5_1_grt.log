@@ -1,0 +1,416 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+read_liberty /home/aakanksha/Crucible/ORFS/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/uart_sweep_test/p3p5_u60_corrected/4_cts.odb
+read_sdc ./results/sky130hd/uart_sweep_test/p3p5_u60_corrected/4_cts.sdc
+source /home/aakanksha/Crucible/ORFS/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   uart
+Die area:                 ( 0 0 ) ( 89195 89195 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     717
+Number of terminals:      46
+Number of snets:          2
+Number of nets:           650
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 132.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 17848.
+[INFO DRT-0033] mcon shape region query size = 9808.
+[INFO DRT-0033] met1 shape region query size = 2302.
+[INFO DRT-0033] via shape region query size = 480.
+[INFO DRT-0033] met2 shape region query size = 313.
+[INFO DRT-0033] via2 shape region query size = 384.
+[INFO DRT-0033] met3 shape region query size = 307.
+[INFO DRT-0033] via3 shape region query size = 384.
+[INFO DRT-0033] met4 shape region query size = 120.
+[INFO DRT-0033] via4 shape region query size = 18.
+[INFO DRT-0033] met5 shape region query size = 30.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1033 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 132 unique inst patterns.
+[INFO DRT-0084]   Complete 344 groups.
+#scanned instances     = 717
+#unique  instances     = 132
+#stdCellGenAp          = 3888
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 2959
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 2070
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:02:05, elapsed time = 00:00:10, memory = 137.10 (MB), peak = 135.39 (MB)
+Took 10 seconds: pin_access
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/uart_sweep_test/p3p5_u60_corrected/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 1252
+[INFO GRT-0019] Found 10 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 47
+Design statistics
+Nets:                645
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal       2020          1818          10.00%
+met2       Vertical         2025          1822          10.02%
+met3       Horizontal       1314          1182          10.05%
+met4       Vertical          891           802          9.99%
+met5       Horizontal        154           139          9.74%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 3: Pattern routing with detours.
+Stage 4: Maze routing on sparsified graph.
+Routing statistics
+Wire length:           29916
+Total via count:       2784
+Total congestion:      0
+Min resource:          0
+Bottleneck:            (5, 0, 2)
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1              1818           821           45.16%             0 /  0 /  0
+met2              1822           813           44.62%             0 /  0 /  0
+met3              1182           114            9.64%             0 /  0 /  0
+met4               802            69            8.60%             0 /  0 /  0
+met5               139             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total             5763          1817           31.53%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 18009 um
+[INFO GRT-0014] Routed nets: 645
+[INFO GRT-0303] Global routing runtime = 00:00:01
+estimate_parasitics -global_routing
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       657
+       10 |     +0.0% |       0 |       0 |             0 |       647
+       20 |     +0.0% |       0 |       0 |             0 |       637
+       30 |     +0.0% |       0 |       0 |             0 |       627
+       40 |     +0.0% |       0 |       0 |             0 |       617
+       50 |     +0.0% |       0 |       0 |             0 |       607
+       60 |     +0.0% |       0 |       0 |             0 |       597
+       70 |     +0.0% |       0 |       0 |             0 |       587
+       80 |     +0.0% |       0 |       0 |             0 |       577
+       90 |     +0.0% |       0 |       0 |             0 |       567
+      100 |     +0.0% |       0 |       0 |             0 |       557
+      110 |     +0.0% |       0 |       0 |             0 |       547
+      120 |     +0.0% |       0 |       0 |             0 |       537
+      130 |     +0.0% |       0 |       0 |             0 |       527
+      140 |     +0.0% |       0 |       0 |             0 |       517
+      150 |     +0.0% |       0 |       0 |             0 |       507
+      160 |     +0.0% |       0 |       0 |             0 |       497
+      170 |     +0.0% |       0 |       0 |             0 |       487
+      180 |     +0.0% |       0 |       0 |             0 |       477
+      190 |     +0.0% |       0 |       0 |             0 |       467
+      200 |     +0.0% |       0 |       0 |             0 |       457
+      210 |     +0.0% |       0 |       0 |             0 |       447
+      220 |     +0.0% |       0 |       0 |             0 |       437
+      230 |     +0.0% |       0 |       0 |             0 |       427
+      240 |     +0.0% |       0 |       0 |             0 |       417
+      250 |     +0.0% |       0 |       0 |             0 |       407
+      260 |     +0.0% |       0 |       0 |             0 |       397
+      270 |     +0.0% |       0 |       0 |             0 |       387
+      280 |     +0.0% |       0 |       0 |             0 |       377
+      290 |     +0.0% |       0 |       0 |             0 |       367
+      300 |     +0.0% |       0 |       0 |             0 |       357
+      310 |     +0.0% |       0 |       0 |             0 |       347
+      320 |     +0.0% |       0 |       0 |             0 |       337
+      330 |     +0.0% |       0 |       0 |             0 |       327
+      340 |     +0.0% |       0 |       0 |             0 |       317
+      350 |     +0.0% |       0 |       0 |             0 |       307
+      360 |     +0.0% |       0 |       0 |             0 |       297
+      370 |     +0.0% |       0 |       0 |             0 |       287
+[WARNING RSZ-0104] Net _459_ only has one pin. Check if it is intended to be dangling.
+      380 |     +0.0% |       0 |       0 |             0 |       277
+[WARNING RSZ-0104] Net _458_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _457_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _456_ only has one pin. Check if it is intended to be dangling.
+      390 |     +0.0% |       0 |       0 |             0 |       267
+[WARNING RSZ-0104] Net _455_ only has one pin. Check if it is intended to be dangling.
+      400 |     +0.0% |       0 |       0 |             0 |       257
+      410 |     +0.0% |       0 |       0 |             0 |       247
+      420 |     +0.0% |       0 |       0 |             0 |       237
+      430 |     +0.0% |       0 |       0 |             0 |       227
+      440 |     +0.0% |       0 |       0 |             0 |       217
+      450 |     +0.0% |       0 |       0 |             0 |       207
+      460 |     +0.0% |       0 |       0 |             0 |       197
+      470 |     +0.0% |       0 |       0 |             0 |       187
+      480 |     +0.0% |       0 |       0 |             0 |       177
+      490 |     +0.0% |       0 |       0 |             0 |       167
+      500 |     +0.0% |       0 |       0 |             0 |       157
+      510 |     +0.0% |       0 |       0 |             0 |       147
+      520 |     +0.0% |       0 |       0 |             0 |       137
+      530 |     +0.0% |       0 |       0 |             0 |       127
+      540 |     +0.0% |       0 |       0 |             0 |       117
+      550 |     +0.0% |       0 |       0 |             0 |       107
+      560 |     +0.0% |       0 |       0 |             0 |        97
+      570 |     +0.0% |       0 |       0 |             0 |        87
+      580 |     +0.0% |       0 |       0 |             0 |        77
+      590 |     +0.0% |       0 |       0 |             0 |        67
+      600 |     +0.0% |       0 |       0 |             0 |        57
+      610 |     +0.0% |       0 |       0 |             0 |        47
+      620 |     +0.0% |       0 |       0 |             0 |        37
+      630 |     +0.0% |       0 |       0 |             0 |        27
+      640 |     +0.0% |       0 |       0 |             0 |        17
+      650 |     +0.0% |       0 |       0 |             0 |         7
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.41s
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 7291.99 um^2
+[INFO DPL-0007] Movable instances area: 5670.44 um^2
+[INFO DPL-0008] Fixed instances area within core: 123.87 um^2
+[INFO DPL-0009] Utilization: 79.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 717 cells
+[INFO DPL-0500] Runtime: 0.01s
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL            9130.2 u
+legalized HPWL           9130.2 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/uart_sweep_test/p3p5_u60_corrected/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics -global_routing
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 26 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 26 out of 26 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.310 |       -2.6 |       -4.1 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      10* |       0 |       6 |        0 |      0 |     3 |    +0.7% |   -0.233 |       -2.1 |       -3.7 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      20* |       0 |      10 |        1 |      0 |     8 |    +1.2% |   -0.235 |       -2.1 |       -3.4 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      30* |       0 |      15 |        1 |      0 |    13 |    +1.5% |   -0.276 |       -2.1 |       -3.3 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      40* |       2 |      20 |        1 |      0 |    16 |    +1.3% |   -0.195 |       -1.8 |       -2.9 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      50* |       2 |      30 |        1 |      0 |    16 |    +1.4% |   -0.141 |       -1.5 |       -1.8 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      57* |       2 |      35 |        2 |      0 |    17 |    +1.8% |   -0.124 |       -1.3 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      60* |       2 |      35 |        2 |      0 |    19 |    +1.8% |   -0.124 |       -1.3 |       -1.5 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      63* |       2 |      35 |        2 |      0 |    17 |    +1.8% |   -0.124 |       -1.3 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      65* |       2 |      36 |        2 |      0 |    17 |    +1.7% |   -0.124 |       -1.2 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      66* |       2 |      36 |        2 |      0 |    17 |    +1.7% |   -0.124 |       -1.2 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      70* |       2 |      36 |        4 |      0 |    19 |    +2.0% |   -0.162 |       -1.4 |       -1.3 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      73* |       2 |      36 |        2 |      0 |    17 |    +1.7% |   -0.124 |       -1.2 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      78* |       2 |      36 |        2 |      0 |    17 |    +1.7% |   -0.124 |       -1.2 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      80* |       2 |      36 |        2 |      0 |    18 |    +1.7% |   -0.124 |       -1.2 |       -1.6 |     26 | uart_tx_inst.prescale_reg\[13\]$_SDFFE_PP0P_/D
+      88* |       2 |      36 |        2 |      0 |    17 |    +1.7% |   -0.135 |       -1.3 |       -1.7 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      90* |       2 |      36 |        2 |      0 |    18 |    +1.7% |   -0.135 |       -1.3 |       -1.8 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+      94* |       2 |      39 |        2 |      0 |    19 |    +1.9% |   -0.135 |       -1.2 |       -1.6 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     100* |       2 |      41 |        2 |      0 |    22 |    +2.2% |   -0.150 |       -1.3 |       -1.7 |     26 | uart_rx_inst.prescale_reg\[18\]$_SDFFE_PP0P_/D
+     100* |       2 |      39 |        2 |      0 |    20 |    +1.9% |   -0.135 |       -1.2 |       -1.6 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     108* |       2 |      39 |        2 |      0 |    20 |    +1.9% |   -0.135 |       -1.2 |       -1.6 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     109* |       2 |      39 |        2 |      0 |    20 |    +1.9% |   -0.135 |       -1.2 |       -1.6 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     110* |       2 |      39 |        2 |      0 |    20 |    +1.9% |   -0.135 |       -1.2 |       -1.6 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     115* |       2 |      41 |        3 |      0 |    20 |    +2.3% |   -0.136 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     116* |       2 |      41 |        3 |      0 |    20 |    +2.3% |   -0.136 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     117* |       2 |      41 |        3 |      0 |    20 |    +2.3% |   -0.136 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     120* |       2 |      42 |        3 |      0 |    21 |    +2.3% |   -0.138 |       -1.3 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[18\]$_SDFFE_PP0P_/D
+     125* |       2 |      41 |        3 |      0 |    20 |    +2.3% |   -0.136 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     126* |       2 |      41 |        3 |      0 |    20 |    +2.3% |   -0.136 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     130* |       2 |      44 |        3 |      0 |    20 |    +2.6% |   -0.136 |       -1.2 |       -1.4 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     132* |       2 |      42 |        3 |      0 |    20 |    +2.4% |   -0.135 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     135* |       2 |      43 |        3 |      0 |    21 |    +2.5% |   -0.135 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     140* |       2 |      46 |        3 |      0 |    22 |    +2.7% |   -0.135 |       -1.2 |       -1.5 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     142* |       2 |      44 |        3 |      0 |    21 |    +2.5% |   -0.135 |       -1.2 |       -1.4 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     144* |       2 |      45 |        3 |      0 |    21 |    +2.6% |   -0.135 |       -1.2 |       -1.4 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     150* |       2 |      48 |        3 |      0 |    23 |    +2.9% |   -0.135 |       -1.2 |       -1.3 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     155* |       3 |      50 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.3 |       -1.2 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     156* |       3 |      50 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.3 |       -1.2 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     158* |       3 |      51 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     159* |       3 |      51 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     160* |       3 |      51 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     161* |       3 |      52 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     162* |       3 |      52 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     162* |       3 |      52 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     26 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     163+ |       3 |      52 |        3 |      0 |    25 |    +3.0% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     165+ |       3 |      53 |        3 |      0 |    25 |    +3.1% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     166+ |       3 |      53 |        3 |      0 |    25 |    +3.1% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     167+ |       3 |      53 |        3 |      0 |    25 |    +3.1% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     168+ |       3 |      53 |        3 |      0 |    25 |    +3.1% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     170+ |       3 |      54 |        3 |      0 |    25 |    +3.2% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     170+ |       3 |      54 |        3 |      0 |    25 |    +3.2% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     171+ |       3 |      54 |        3 |      0 |    25 |    +3.2% |   -0.135 |       -1.2 |       -1.1 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     174+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     175+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     176+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     177+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     178+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     179+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     180+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     180+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+     181+ |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+    final |       3 |      56 |        3 |      0 |    25 |    +3.3% |   -0.135 |       -1.1 |       -1.0 |     15 | uart_rx_inst.prescale_reg\[16\]$_SDFFE_PP0P_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 3 buffers.
+[INFO RSZ-0040] Inserted 3 buffers.
+[INFO RSZ-0051] Resized 56 instances: 56 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 25 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 56.55s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.03s
+Took 57 seconds: repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -verbose
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 7291.99 um^2
+[INFO DPL-0007] Movable instances area: 5859.37 um^2
+[INFO DPL-0008] Fixed instances area within core: 123.87 um^2
+[INFO DPL-0009] Utilization: 82.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 717 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        177 |        37 |       140
+        1 |        160 |        24 |       136
+        2 |         72 |        14 |        58
+        3 |         96 |        10 |        86
+        4 |         79 |         7 |        72
+        5 |         68 |         8 |        60
+        6 |         40 |         6 |        34
+        7 |         23 |         5 |        18
+        8 |         46 |         5 |        41
+        9 |         50 |         6 |        44
+       10 |         32 |         6 |        26
+       20 |         18 |         2 |        16
+       24 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 24.
+[INFO DPL-0500] Runtime: 0.13s
+Placement Analysis
+---------------------------------
+total displacement        717.8 u
+average displacement        1.0 u
+max displacement           26.4 u
+original HPWL            9167.5 u
+legalized HPWL          10061.5 u
+delta HPWL                   10 %
+
+check_placement -verbose
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/uart_sweep_test/p3p5_u60_corrected/congestion_post_repair_timing.rpt
+estimate_parasitics -global_routing
+Repair antennas...
+[INFO GRT-0012] Found 0 antenna violations.
+check_placement -verbose
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics -global_routing
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 5983 um^2 82% utilization.
+[INFO FLW-0007] clock clk period 3.500000
+[INFO FLW-0008] Clock clk period 3.481
+[INFO FLW-0009] Clock clk slack -0.165
+write_sdc -no_timestamp ./results/sky130hd/uart_sweep_test/p3p5_u60_corrected/updated_clks.sdc
+[INFO FLW-0011] Path endpoint path count 123
+write_sdc -no_timestamp ./results/sky130hd/uart_sweep_test/p3p5_u60_corrected/5_1_grt.sdc
+write_db ./results/sky130hd/uart_sweep_test/p3p5_u60_corrected/5_1_grt.odb
+Elapsed time: 1:15.00[h:]min:sec. CPU time: user 494.02 sys 18.47 (683%). Peak memory: 268104KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb         75      512     6.83      261 07245ba032
+5_1_grt                .sdc                                       a8b09394d9

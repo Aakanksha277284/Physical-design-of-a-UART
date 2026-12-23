@@ -1,0 +1,7 @@
+Reading results/sky130hd/uart_sweep_test/p4p5_u60_dynamic/6_final.gds ..
+    0.1s DRC section
+    0.1s BEOL section
+    9.3s OFFGRID-ANGLES section
+    9.6s Writing report database: /home/aakanksha/Crucible/ORFS/flow/reports/sky130hd/uart_sweep_test/p4p5_u60_dynamic/6_drc.lyrdb ..
+    9.6s Total violations: 0
+Elapsed time: 0:09.91[h:]min:sec. CPU time: user 14.94 sys 0.38 (154%). Peak memory: 150236KB.
